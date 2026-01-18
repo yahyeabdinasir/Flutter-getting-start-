@@ -1,11 +1,11 @@
-class Quoteaaa {
+class Quote {
 
   String text;
 
   String author;
 
 
-  Quoteaaa({ required  this.text,  required this.author});
+  Quote({ required  this.text,  required this.author});
 
 
 }
